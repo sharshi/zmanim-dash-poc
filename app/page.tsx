@@ -42,8 +42,8 @@ export default function ZmanimDashboard() {
 
   return (
     <div className="container mx-auto py-8 px-4">
-      <h1 className="text-3xl font-bold text-center mb-8">Zmanim Dashboard</h1>
-
+      <h1 className="text-3xl font-bold text-center mb-8">Zmanim Dashboard POC</h1>
+      <p>⚠️ 100% vibe coded ⚠️</p>
       <div className="max-w-md mx-auto mb-8">
         <ZipcodeForm onSubmit={handleZipcodeSubmit} isLoading={loading} savedZipcode={savedZipcode} />
       </div>
